@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Weather Forecast</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">全球城市即時天氣</p>
+          <h1>Global Weather Forecast</h1>
+          <p class="subtitle">挑選城市，查看目前氣溫、濕度與未來 3 天預報。</p>
+        </div>
+      </header>
+
+      <section class="panel">
+        <label for="citySelect">選擇城市</label>
+        <select id="citySelect"></select>
+        <div id="status" class="status">正在載入城市資料...</div>
+      </section>
+
+      <section class="panel weather-card" id="weatherCard" hidden>
+        <div class="weather-summary">
+          <div>
+            <p class="city-name" id="cityName">-</p>
+            <p class="condition" id="condition">-</p>
+          </div>
+          <div class="temp-block">
+            <div class="temp" id="temperature">--°C</div>
+            <div class="humidity" id="humidity">濕度：--%</div>
+          </div>
+        </div>
+
+        <div class="forecast-grid" id="forecastGrid"></div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

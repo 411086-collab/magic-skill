@@ -1,0 +1,140 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", "Noto Sans TC", sans-serif;
+  background: linear-gradient(135deg, #071c2f, #0f3d66);
+  color: #f6fbff;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #071c2f, #0f3d66);
+}
+
+.app-shell {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+.hero {
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  color: #79c7ff;
+  font-size: 0.8rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 3vw, 2.6rem);
+}
+
+.subtitle {
+  margin: 8px 0 0;
+  color: #b8d8f2;
+}
+
+.panel {
+  background: rgba(5, 20, 36, 0.76);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #3a6f95;
+  background: #0f2b43;
+  color: #f6fbff;
+  font-size: 1rem;
+}
+
+.status {
+  margin-top: 10px;
+  color: #8cd0ff;
+}
+
+.weather-card {
+  display: block;
+}
+
+.weather-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.city-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.condition {
+  margin: 0;
+  color: #cfe7ff;
+}
+
+.temp-block {
+  text-align: right;
+}
+
+.temp {
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+.humidity {
+  color: #cfe7ff;
+}
+
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.forecast-card {
+  background: rgba(14, 44, 71, 0.85);
+  border-radius: 14px;
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.forecast-card h3 {
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+}
+
+.forecast-card p {
+  margin: 4px 0;
+  color: #dcefff;
+}
+
+@media (max-width: 600px) {
+  .weather-summary {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .temp-block {
+    text-align: left;
+  }
+}

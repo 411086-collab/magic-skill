@@ -1,0 +1,86 @@
+[
+  {
+    "iso_code": "TW",
+    "country_name": "台灣",
+    "city_name_en": "Taipei",
+    "latitude": 25.032969,
+    "longitude": 121.565418
+  },
+  {
+    "iso_code": "JP",
+    "country_name": "日本",
+    "city_name_en": "Tokyo",
+    "latitude": 35.676192,
+    "longitude": 139.650311
+  },
+  {
+    "iso_code": "KR",
+    "country_name": "韓國",
+    "city_name_en": "Seoul",
+    "latitude": 37.566536,
+    "longitude": 126.977966
+  },
+  {
+    "iso_code": "SG",
+    "country_name": "新加坡",
+    "city_name_en": "Singapore",
+    "latitude": 1.352083,
+    "longitude": 103.819836
+  },
+  {
+    "iso_code": "IN",
+    "country_name": "印度",
+    "city_name_en": "New Delhi",
+    "latitude": 28.613939,
+    "longitude": 77.209023
+  },
+  {
+    "iso_code": "GB",
+    "country_name": "英國",
+    "city_name_en": "London",
+    "latitude": 51.507351,
+    "longitude": -0.127758
+  },
+  {
+    "iso_code": "FR",
+    "country_name": "法國",
+    "city_name_en": "Paris",
+    "latitude": 48.856613,
+    "longitude": 2.352222
+  },
+  {
+    "iso_code": "DE",
+    "country_name": "德國",
+    "city_name_en": "Berlin",
+    "latitude": 52.520008,
+    "longitude": 13.404954
+  },
+  {
+    "iso_code": "US",
+    "country_name": "美國",
+    "city_name_en": "New York",
+    "latitude": 40.712776,
+    "longitude": -74.005974
+  },
+  {
+    "iso_code": "MX",
+    "country_name": "墨西哥",
+    "city_name_en": "Mexico City",
+    "latitude": 19.432608,
+    "longitude": -99.133209
+  },
+  {
+    "iso_code": "AU",
+    "country_name": "澳洲",
+    "city_name_en": "Sydney",
+    "latitude": -33.868820,
+    "longitude": 151.209296
+  },
+  {
+    "iso_code": "KE",
+    "country_name": "肯亞",
+    "city_name_en": "Nairobi",
+    "latitude": -1.292066,
+    "longitude": 36.821946
+  }
+]
